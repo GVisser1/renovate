@@ -3,7 +3,7 @@
   "description": "Shared Renovate rules for GVisser1's projects",
   "extends": ["config:best-practices", ":rebaseStalePrs"],
   "timezone": "Europe/Amsterdam",
-  "schedule": ["before 6am on monday"],
+  "schedule": ["on monday"],
   "labels": ["dependencies"],
   "commitMessagePrefix": "{{#if isMajor}}Major{{else}}{{#if isMinor}}Minor{{else}}{{#if isPatch}}Patch{{else}}Update{{/if}}{{/if}}{{/if}}",
   "platformAutomerge": false,
@@ -12,7 +12,7 @@
   },
   "lockFileMaintenance": {
     "enabled": true,
-    "schedule": ["before 6am on monday"]
+    "schedule": ["on monday"]
   },
   "packageRules": [
     {
